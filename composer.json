@@ -1,0 +1,40 @@
+{
+    "name": "biomixa/kirby-nutrition-panel",
+    "description": "Nutrition facts for recipes in Kirby: an accessible table with percent Daily Values and schema.org data, as a block or a snippet",
+    "type": "kirby-plugin",
+    "version": "1.0.0",
+    "license": "MIT",
+    "homepage": "https://biomixa.com/",
+    "keywords": ["kirby", "kirby-plugin", "recipe", "nutrition", "schema.org", "block"],
+    "authors": [
+        {
+            "name": "BIOMIXA",
+            "homepage": "https://biomixa.com/"
+        }
+    ],
+    "support": {
+        "docs": "https://github.com/biomixa/kirby-nutrition-panel#readme",
+        "issues": "https://github.com/biomixa/kirby-nutrition-panel/issues",
+        "source": "https://github.com/biomixa/kirby-nutrition-panel"
+    },
+    "require": {
+        "php": ">=8.2.0",
+        "getkirby/composer-installer": "^1.2"
+    },
+    "autoload": {
+        "psr-4": {
+            "Biomixa\\NutritionPanel\\": "src/"
+        }
+    },
+    "config": {
+        "allow-plugins": {
+            "getkirby/composer-installer": true
+        }
+    },
+    "extra": {
+        "installer-name": "nutrition-panel",
+        "kirby": {
+            "compatible": "^5.0 || ^6.0"
+        }
+    }
+}

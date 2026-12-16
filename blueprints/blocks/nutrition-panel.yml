@@ -1,0 +1,125 @@
+name: Nutrition panel
+icon: table
+fields:
+  basis:
+    label: The numbers below are for
+    type: toggles
+    default: serving
+    options:
+      serving: One serving
+      recipe: The whole recipe
+  serving:
+    label: Serving size
+    type: text
+    placeholder: 1 bowl (250 g)
+    width: 1/2
+  servings:
+    label: Servings in the recipe
+    type: number
+    min: 1
+    width: 1/2
+    help: Needed when the numbers are for the whole recipe
+  calories:
+    label: Calories
+    type: number
+    min: 0
+    step: any
+    width: 1/3
+  fat:
+    label: Total fat
+    type: number
+    min: 0
+    step: any
+    after: g
+    width: 1/3
+  saturatedfat:
+    label: Saturated fat
+    type: number
+    min: 0
+    step: any
+    after: g
+    width: 1/3
+  transfat:
+    label: Trans fat
+    type: number
+    min: 0
+    step: any
+    after: g
+    width: 1/3
+  cholesterol:
+    label: Cholesterol
+    type: number
+    min: 0
+    step: any
+    after: mg
+    width: 1/3
+  sodium:
+    label: Sodium
+    type: number
+    min: 0
+    step: any
+    after: mg
+    width: 1/3
+  carbohydrate:
+    label: Total carbohydrate
+    type: number
+    min: 0
+    step: any
+    after: g
+    width: 1/3
+  fiber:
+    label: Dietary fiber
+    type: number
+    min: 0
+    step: any
+    after: g
+    width: 1/3
+  sugars:
+    label: Total sugars
+    type: number
+    min: 0
+    step: any
+    after: g
+    width: 1/3
+  addedsugars:
+    label: Added sugars
+    type: number
+    min: 0
+    step: any
+    after: g
+    width: 1/3
+  protein:
+    label: Protein
+    type: number
+    min: 0
+    step: any
+    after: g
+    width: 1/3
+  vitamind:
+    label: Vitamin D
+    type: number
+    min: 0
+    step: any
+    after: mcg
+    width: 1/3
+  calcium:
+    label: Calcium
+    type: number
+    min: 0
+    step: any
+    after: mg
+    width: 1/3
+  iron:
+    label: Iron
+    type: number
+    min: 0
+    step: any
+    after: mg
+    width: 1/3
+  potassium:
+    label: Potassium
+    type: number
+    min: 0
+    step: any
+    after: mg
+    width: 1/3
